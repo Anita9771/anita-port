@@ -17,11 +17,11 @@ const Projects = () => {
       githubUrl: null,
     },
     {
-      title: "Adedipe & Adedipe Legal Firm",
+      title: "Rent Ease",
       description:
-        "Online presence platform for a legal firm based in Lagos, Nigeria. Professional website featuring services, team, and legal expertise.",
-      tech: ["Wordpress"],
-      liveUrl: "https://adedipeadedipe.com",
+        "The Rent management SaaS platform built for modern estates who want to manage their property with ease",
+      tech: ["Next.js", "Postgress", "Node.js"],
+      liveUrl: "https://rent-ease-fe.vercel.app",
       githubUrl: null,
     },
     {
