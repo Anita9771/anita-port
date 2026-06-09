@@ -8,15 +8,7 @@ const Projects = () => {
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   const projects = [
-    {
-      title: "GCA Ministries International",
-      description:
-        "An online presence platform for a church headquartered in Austria. A modern, responsive website showcasing the church's mission, events, and community engagement.",
-      tech: ["React.js", "Node.js", "Tailwind CSS", "MongoDB"],
-      liveUrl: "https://gcaminternational.com",
-      githubUrl: null,
-    },
-    {
+  {
       title: "Rent Ease",
       description:
         "The Rent management SaaS platform built for modern estates who want to manage their property with ease",
@@ -32,6 +24,14 @@ const Projects = () => {
       liveUrl: "https://ch-client-seven.vercel.app/register",
       githubUrl: null,
     },
+      {
+      title: "Golden Coral Crafts Online Store",
+      description:
+        "An online store for a crafts brand that sells coral beads on whatsapp.",
+      tech: ["Next.js", "Tailwind CSS", "Whatsapp API"],
+      liveUrl: "https://golden-coral-crafts.vercel.app",
+      githubUrl: null,
+    },
     {
       title: "Plain Tees Online Store",
       description:
@@ -41,11 +41,11 @@ const Projects = () => {
       githubUrl: null,
     },
     {
-      title: "Golden Coral Crafts Online Store",
+      title: "GCA Ministries International",
       description:
-        "An online store for a crafts brand that sells coral beads on whatsapp.",
-      tech: ["Next.js", "Tailwind CSS", "Whatsapp API"],
-      liveUrl: "https://golden-coral-crafts.vercel.app",
+        "An online presence platform for a church headquartered in Austria. A modern, responsive website showcasing the church's mission, events, and community engagement.",
+      tech: ["React.js", "Node.js", "Tailwind CSS", "MongoDB"],
+      liveUrl: "https://gcaminternational.com",
       githubUrl: null,
     },
   ];
